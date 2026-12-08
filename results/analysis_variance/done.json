@@ -1,0 +1,14 @@
+{
+ "runs": [
+  "mbv3_s0_sp0",
+  "mbv3_s1_sp0",
+  "mbv3_s2_sp0",
+  "mbv3_s0_sp1",
+  "mbv3_s0_sp2",
+  "r50_s0_sp0",
+  "r50_s1_sp0",
+  "r50_s2_sp0",
+  "r50_s0_sp1",
+  "r50_s0_sp2"
+ ]
+}

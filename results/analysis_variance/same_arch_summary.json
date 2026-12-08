@@ -1,0 +1,5 @@
+{
+ "n_pairs": 12,
+ "frac_p_below_0_05": 0.25,
+ "max_acc_gap_between_identical_recipes": 0.0022956841138659367
+}

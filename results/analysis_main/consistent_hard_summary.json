@@ -1,0 +1,11 @@
+{
+ "n_train": 37965,
+ "n_consistent_hard": 1091,
+ "threshold_fraction": 0.75,
+ "top_k": 0.05,
+ "expected_if_independent": 1.420939301147461e-05,
+ "share_in_dup_clusters_hard": 0.035747021081576534,
+ "share_in_dup_clusters_all": 0.17940208086395365,
+ "n_all_runs_eval_wrong": 1,
+ "n_consistent_hard_and_all_wrong": 1
+}

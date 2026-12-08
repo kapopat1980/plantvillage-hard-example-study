@@ -1,0 +1,7 @@
+{
+ "n_images": 54305,
+ "n_clusters": 47561,
+ "frac_images_in_multi_clusters": 0.14713193996869534,
+ "max_cluster_size": 3483,
+ "phash_T": 6
+}

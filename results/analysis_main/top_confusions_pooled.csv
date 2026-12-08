@@ -1,0 +1,16 @@
+true,pred,count
+Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,77
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,27
+Tomato___Early_blight,Tomato___Target_Spot,21
+Cherry_(including_sour)___healthy,Soybean___healthy,21
+Tomato___Late_blight,Tomato___healthy,20
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,19
+Tomato___Late_blight,Tomato___Bacterial_spot,18
+Tomato___Late_blight,Potato___Late_blight,16
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,14
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Spider_mites Two-spotted_spider_mite,14
+Tomato___Early_blight,Tomato___Late_blight,13
+Tomato___Target_Spot,Tomato___healthy,12
+Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,11
+Soybean___healthy,Apple___healthy,9
+"Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot",9
