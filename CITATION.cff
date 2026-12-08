@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the released results, please cite it as below (and the paper once published)."
+title: "Which Leaf Images Are Hard? Cross-Architecture Structure of Example Difficulty, Error Consistency and Pruning Transfer on a Duplicate-Aware PlantVillage Benchmark: code and results"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Meva
+    given-names: Divyakant
+    affiliation: "Faculty of Computer Applications, Marwadi University, Rajkot, Gujarat, India"
+  # - family-names: ...   # add co-authors
+repository-code: "https://github.com/YOUR-USERNAME/plantvillage-hard-example-study"
+# doi: 10.5281/zenodo.XXXXXXX   # add after archiving a release on Zenodo
+keywords:
+  - plant disease classification
+  - PlantVillage
+  - example difficulty
+  - data pruning
+  - error consistency
+  - reproducibility
