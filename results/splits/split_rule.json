@@ -1,0 +1,9 @@
+{
+ "rule": "big_to_train",
+ "fracs": [
+  0.7,
+  0.1,
+  0.2
+ ],
+ "phash_T": 6
+}
